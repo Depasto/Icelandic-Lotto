@@ -1,0 +1,34 @@
+[
+  {
+    "first_draw": "1986-11-01",
+    "precision": "month",
+    "maximum": 32,
+    "source": "Użytkownik: listopad 1986; dokładny dzień pierwszego losowania niepodany."
+  },
+  {
+    "first_draw": "1988-09-10",
+    "precision": "day",
+    "maximum": 38,
+    "source": "Użytkownik: data pierwszego losowania w nowym zakresie."
+  },
+  {
+    "first_draw": "2008-05-17",
+    "precision": "day",
+    "maximum": 40,
+    "source": "Użytkownik: data pierwszego losowania w nowym zakresie."
+  },
+  {
+    "first_draw": "2022-07-02",
+    "precision": "day",
+    "maximum": 42,
+    "source": "Użytkownik: pierwsze losowanie; zmiana przepisów od 2022-06-26.",
+    "reference": "https://files.reglugerd.is/pdf/1170-2012/d/2022-06-26"
+  },
+  {
+    "first_draw": "2025-05-24",
+    "precision": "day",
+    "maximum": 45,
+    "source": "Użytkownik: pierwsze losowanie; komunikat organizatora z 2025-05-18.",
+    "reference": "https://games.lotto.is/um-okkur/frett/18-5-2025-lotto-breytist-i-ur-5-42-i-5-45"
+  }
+]
